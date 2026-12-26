@@ -1648,3 +1648,288 @@ alignment:
     lean: Hamming.Transport.equalizes_iff
     module: SolutionTransport
     status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Changes.step
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Changes.zero
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Changes.sx
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Changes.sy
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Changes.sn
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Changes.all_orders
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Changes.sign
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Changes.all_signs
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Changes.support_sets
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Changes.agreement
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Changes.at_support
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.axis_eq
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.surviving_same
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.twenty_six
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.table_eq
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.as_brackets
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.boolean_inversion
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.census_totals
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.example333
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.rebuild7
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.rebuild_eight
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.rebuild9
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.in_box
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.profile_count
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.unlisted_zero
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.minimum_assignments
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.minimum_inclusion
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.minimum_contribution
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.fullMask_box
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.negative_example
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Assembly.step
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.difference_grid
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.test_sizes
+    module: SolutionFormula
+    status: proved
+  - source: Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion
+      and arithmetic of transitions.
+    lean: Hamming.Formula.test_meaning
+    module: SolutionFormula
+    status: proved
+  - source: Sections 4 and 5. Canonical words classify isomorphism and their multiplicity
+      gives the stabilizer order.
+    lean: Hamming.Canonical.layout
+    module: SolutionCanonical
+    status: proved
+  - source: Sections 4 and 5. Canonical words classify isomorphism and their multiplicity
+      gives the stabilizer order.
+    lean: Hamming.Canonical.ordered_exists
+    module: SolutionCanonical
+    status: proved
+  - source: Sections 4 and 5. Canonical words classify isomorphism and their multiplicity
+      gives the stabilizer order.
+    lean: Hamming.Canonical.naming
+    module: SolutionCanonical
+    status: proved
+  - source: Sections 4 and 5. Canonical words classify isomorphism and their multiplicity
+      gives the stabilizer order.
+    lean: Hamming.Canonical.concatenate_injective
+    module: SolutionCanonical
+    status: proved
+  - source: Sections 4 and 5. Canonical words classify isomorphism and their multiplicity
+      gives the stabilizer order.
+    lean: Hamming.Canonical.record_iff
+    module: SolutionCanonical
+    status: proved
+  - source: Sections 4 and 5. Canonical words classify isomorphism and their multiplicity
+      gives the stabilizer order.
+    lean: Hamming.Canonical.mem_words
+    module: SolutionCanonical
+    status: proved
+  - source: Sections 4 and 5. Canonical words classify isomorphism and their multiplicity
+      gives the stabilizer order.
+    lean: Hamming.Canonical.least
+    module: SolutionCanonical
+    status: proved
+  - source: Sections 4 and 5. Canonical words classify isomorphism and their multiplicity
+      gives the stabilizer order.
+    lean: Hamming.Canonical.transport
+    module: SolutionCanonical
+    status: proved
+  - source: Sections 4 and 5. Canonical words classify isomorphism and their multiplicity
+      gives the stabilizer order.
+    lean: Hamming.Canonical.words_iso
+    module: SolutionCanonical
+    status: proved
+  - source: Sections 4 and 5. Canonical words classify isomorphism and their multiplicity
+      gives the stabilizer order.
+    lean: Hamming.Canonical.canon_iff
+    module: SolutionCanonical
+    status: proved
+  - source: Sections 4 and 5. Canonical words classify isomorphism and their multiplicity
+      gives the stabilizer order.
+    lean: Hamming.Canonical.length_canon
+    module: SolutionCanonical
+    status: proved
+  - source: Sections 4 and 5. Canonical words classify isomorphism and their multiplicity
+      gives the stabilizer order.
+    lean: Hamming.Canonical.canon_iff_any
+    module: SolutionCanonical
+    status: proved
+  - source: Sections 4 and 5. Canonical words classify isomorphism and their multiplicity
+      gives the stabilizer order.
+    lean: Hamming.Canonical.coset
+    module: SolutionCanonical
+    status: proved
+  - source: Sections 4 and 5. Canonical words classify isomorphism and their multiplicity
+      gives the stabilizer order.
+    lean: Hamming.Canonical.multiplicity
+    module: SolutionCanonical
+    status: proved
+  - source: Sections 4 and 5. Canonical words classify isomorphism and their multiplicity
+      gives the stabilizer order.
+    lean: Hamming.Canonical.canon_multiplicity
+    module: SolutionCanonical
+    status: proved
+  - source: Sections 4 and 5. Canonical words classify isomorphism and their multiplicity
+      gives the stabilizer order.
+    lean: Hamming.Canonical.canon_stabilizer
+    module: SolutionCanonical
+    status: proved
+  - source: Sections 4 and 5. Canonical words classify isomorphism and their multiplicity
+      gives the stabilizer order.
+    lean: Hamming.Canonical.canon_order
+    module: SolutionCanonical
+    status: proved
+  - source: Section 8. Identification of the two enumerations on prescribed supports,
+      including zero counts.
+    lean: Hamming.Formula.full_iff
+    module: SolutionCensus
+    status: proved
+  - source: Section 8. Identification of the two enumerations on prescribed supports,
+      including zero counts.
+    lean: Hamming.Formula.cross_count
+    module: SolutionCensus
+    status: proved
+  - source: Section 8. Identification of the two enumerations on prescribed supports,
+      including zero counts.
+    lean: Hamming.Formula.cross_sum
+    module: SolutionCensus
+    status: proved
+  - source: Section 8. Identification of the two enumerations on prescribed supports,
+      including zero counts.
+    lean: Hamming.Formula.profile_census
+    module: SolutionCensus
+    status: proved
+  - source: Section 8. Identification of the two enumerations on prescribed supports,
+      including zero counts.
+    lean: Hamming.Formula.census_same_flags
+    module: SolutionCensus
+    status: proved
+  - source: Section 8. Identification of the two enumerations on prescribed supports,
+      including zero counts.
+    lean: Hamming.Formula.unlisted_census_zero
+    module: SolutionCensus
+    status: proved

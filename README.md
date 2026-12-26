@@ -18,5 +18,8 @@ Each comparator names the exact targets for one mechanical check. Its challenge 
 * [bridge](comparator-bridge.json) (27 targets). Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and the number of embeddings.
 * [classification](comparator-classification.json) (6 targets). Abstract and Theorem 5. The complete rule in both directions, and decline with unchanged dimension.
 * [transport](comparator-transport.json) (5 targets). Lemma 3. Arbitrary nonempty row sets with the same equality partitions and spare-letter flags.
+* [formula](comparator-formula.json) (34 targets). Sections 5, 6 and 8. The symmetric expansion, fixed supports, inversion and arithmetic of transitions.
+* [canonical](comparator-canonical.json) (17 targets). Sections 4 and 5. Canonical words classify isomorphism and their multiplicity gives the stabilizer order.
+* [census](comparator-census.json) (6 targets). Section 8. Identification of the two enumerations on prescribed supports, including zero counts.
 
 Run `lake build` with the pinned toolchain. A mechanical preflight does not constitute peer review or permanent registration.

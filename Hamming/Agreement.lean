@@ -7,13 +7,11 @@ set_option maxHeartbeats 0
 set_option maxRecDepth 200000
 
 abbrev Triple := ℕ × ℕ × ℕ
-def side : Letter → ℕ
-  | .inl v => v.val
-  | .inr v => v.val
+def side (l : Letter) : ℕ :=
+  Sum.casesOn l (fun v => v.val) (fun v => v.val)
 
-def fits (e : Bool) : Letter → Bool
-  | .inl _ => true
-  | .inr _ => e
+def fits (e : Bool) (l : Letter) : Bool :=
+  Sum.casesOn l (fun _ => true) (fun _ => e)
 
 def size (t : Term) : Triple := (side t.2.1,side t.2.2.1,side t.2.2.2)
 
@@ -27,11 +25,13 @@ def predict (k : ℕ) (s : Triple) (e : ℕ) : ℕ :=
        fits (e.testBit 2) t.2.2.2 then t.1 else 0).sum
 
 def checks (p : Profile) : Bool :=
-  let (k,s,M) := p
+  let k := p.1
+  let s := p.2.1
+  let M := p.2.2
   let legal := (List.range 8).filter fun e =>
     (!e.testBit 0 || k-4 ≤ s.1) && (!e.testBit 1 || k-4 ≤ s.2.1) &&
     (!e.testBit 2 || k-4 ≤ s.2.2)
-  (M.map Prod.fst == legal) && M.all fun (e,n) => predict k s e == n
+  (M.map Prod.fst == legal) && M.all fun a => predict k s a.1 == a.2
 
 def termSupports (k : ℕ) : List Triple := ((table (k-4)).map size).eraseDups
 

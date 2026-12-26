@@ -1,0 +1,18 @@
+{
+  "challenge_module": "ChallengeCensus",
+  "solution_module": "SolutionCensus",
+  "theorem_names": [
+    "Hamming.Formula.full_iff",
+    "Hamming.Formula.cross_count",
+    "Hamming.Formula.cross_sum",
+    "Hamming.Formula.profile_census",
+    "Hamming.Formula.census_same_flags",
+    "Hamming.Formula.unlisted_census_zero"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

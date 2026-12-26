@@ -1,6 +1,6 @@
 name = "hamming"
 version = "0.1.0"
-defaultTargets = ["SolutionDimension", "ChallengeDimension", "SolutionBinary", "ChallengeBinary", "SolutionCross", "ChallengeCross", "SolutionProjection", "ChallengeProjection", "SolutionCatalogue", "ChallengeCatalogue", "SolutionAsymptotic", "ChallengeAsymptotic", "SolutionExclusions", "ChallengeExclusions", "SolutionExamples", "ChallengeExamples", "SolutionPartition", "ChallengePartition", "SolutionAssembly", "ChallengeAssembly", "SolutionSpecial", "ChallengeSpecial", "SolutionBridge", "ChallengeBridge", "SolutionClassification", "ChallengeClassification", "SolutionTransport", "ChallengeTransport"]
+defaultTargets = ["SolutionDimension", "ChallengeDimension", "SolutionBinary", "ChallengeBinary", "SolutionCross", "ChallengeCross", "SolutionProjection", "ChallengeProjection", "SolutionCatalogue", "ChallengeCatalogue", "SolutionAsymptotic", "ChallengeAsymptotic", "SolutionExclusions", "ChallengeExclusions", "SolutionExamples", "ChallengeExamples", "SolutionPartition", "ChallengePartition", "SolutionAssembly", "ChallengeAssembly", "SolutionSpecial", "ChallengeSpecial", "SolutionBridge", "ChallengeBridge", "SolutionClassification", "ChallengeClassification", "SolutionTransport", "ChallengeTransport", "SolutionFormula", "ChallengeFormula", "SolutionCanonical", "ChallengeCanonical", "SolutionCensus", "ChallengeCensus"]
 
 [[require]]
 name = "mathlib"
@@ -93,3 +93,21 @@ name = "SolutionTransport"
 
 [[lean_lib]]
 name = "ChallengeTransport"
+
+[[lean_lib]]
+name = "SolutionFormula"
+
+[[lean_lib]]
+name = "ChallengeFormula"
+
+[[lean_lib]]
+name = "SolutionCanonical"
+
+[[lean_lib]]
+name = "ChallengeCanonical"
+
+[[lean_lib]]
+name = "SolutionCensus"
+
+[[lean_lib]]
+name = "ChallengeCensus"

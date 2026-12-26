@@ -1,0 +1,29 @@
+{
+  "challenge_module": "ChallengeCanonical",
+  "solution_module": "SolutionCanonical",
+  "theorem_names": [
+    "Hamming.Canonical.layout",
+    "Hamming.Canonical.ordered_exists",
+    "Hamming.Canonical.naming",
+    "Hamming.Canonical.concatenate_injective",
+    "Hamming.Canonical.record_iff",
+    "Hamming.Canonical.mem_words",
+    "Hamming.Canonical.least",
+    "Hamming.Canonical.transport",
+    "Hamming.Canonical.words_iso",
+    "Hamming.Canonical.canon_iff",
+    "Hamming.Canonical.length_canon",
+    "Hamming.Canonical.canon_iff_any",
+    "Hamming.Canonical.coset",
+    "Hamming.Canonical.multiplicity",
+    "Hamming.Canonical.canon_multiplicity",
+    "Hamming.Canonical.canon_stabilizer",
+    "Hamming.Canonical.canon_order"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
