@@ -1,0 +1,20 @@
+{
+  "challenge_module": "ChallengeExclusions",
+  "solution_module": "SolutionExclusions",
+  "theorem_names": [
+    "Hamming.Mask.check_sound",
+    "Hamming.Mask.all6",
+    "Hamming.Mask.all7",
+    "Hamming.Mask.all8",
+    "Hamming.Mask.exclude",
+    "Hamming.partition_sizes",
+    "Hamming.exclusions",
+    "Hamming.recheck_total"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

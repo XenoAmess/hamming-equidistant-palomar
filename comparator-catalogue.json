@@ -1,0 +1,40 @@
+{
+  "challenge_module": "ChallengeCatalogue",
+  "solution_module": "SolutionCatalogue",
+  "theorem_names": [
+    "Hamming.Template.invariant",
+    "Hamming.Template.separate",
+    "Hamming.Template.count",
+    "Hamming.Template.compute",
+    "Hamming.Template.distinct",
+    "Hamming.Realize.verified",
+    "Hamming.Realize.value_at_minimum",
+    "Hamming.Realize.Valid.full",
+    "Hamming.Realize.Valid.support_iff",
+    "Hamming.Realize.Valid.check_iff",
+    "Hamming.Realize.compressed_side",
+    "Hamming.Realize.Valid.equal_iff",
+    "Hamming.Realize.Valid.smallest_box",
+    "Hamming.Realize.Valid.realizes_iff",
+    "Hamming.Realize.rows_listed",
+    "Hamming.Realize.group_pos",
+    "Hamming.Realize.count",
+    "Hamming.Realize.distinct",
+    "Hamming.Realize.realizes_iff",
+    "Hamming.Realize.every_appears",
+    "Hamming.Realize.realizing_eq",
+    "Hamming.Realize.common_eq",
+    "Hamming.Realize.counts",
+    "Hamming.Realize.minimaOf_eq",
+    "Hamming.Realize.support_groups",
+    "Hamming.Automorph.card_eq_order",
+    "Hamming.Automorph.table_order",
+    "Hamming.Automorph.table_card"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

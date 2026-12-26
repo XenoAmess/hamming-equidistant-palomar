@@ -393,3 +393,443 @@ alignment:
     lean: Hamming.Projection.equalizes_projection_iff
     module: SolutionProjection
     status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Template.invariant
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Template.separate
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Template.count
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Template.compute
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Template.distinct
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.verified
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.value_at_minimum
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.Valid.full
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.Valid.support_iff
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.Valid.check_iff
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.compressed_side
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.Valid.equal_iff
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.Valid.smallest_box
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.Valid.realizes_iff
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.rows_listed
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.group_pos
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.count
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.distinct
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.realizes_iff
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.every_appears
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.realizing_eq
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.common_eq
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.counts
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.minimaOf_eq
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Realize.support_groups
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Automorph.card_eq_order
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Automorph.table_order
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 4, 5 and 8. The catalogue of 219 representatives, all extension
+      flags, separation, support counts and stabilizer orders.
+    lean: Hamming.Automorph.table_card
+    module: SolutionCatalogue
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Diagonal.sufficient
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.seven_iff
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.seven_count
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.seven_minimum_iff
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.seven_minimum_count
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Injective.card_others
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Injective.touched_le
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Injective.suffix_full
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Injective.dist_full
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Injective.sufficient
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Injective.realize
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Injective.outside
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Injective.block
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Injective.no_other
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Injective.one_other
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Injective.many_others
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Injective.necessary
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Injective.equalizes_iff
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Injective.finset_iff
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Injective.max_letter
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Injective.two_largest
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.arrays
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.falling
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.falling_pair
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.collisions_count
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.collision_probability
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.uniform
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.distinct_count
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.conditioning
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.injections
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.collision_bound
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.array_bound
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.equalizer_limit
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.words_eq
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.words3
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.words4
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.words5
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.words6
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.fits_iff
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.occurrences_total
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.at_most_two
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.profiles
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.profile_iff
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.assignment_count
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.assignment_counts
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.assignments_realized
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.profile_totals
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.dimension_rows
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.minimumCount_eq
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.leading_eq
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.minimum_limit
+    module: SolutionAsymptotic
+    status: proved
+  - source: Sections 3 and 7. Partial diagonals, the injective-column criterion, word
+      counts, collision estimates and limiting proportions.
+    lean: Hamming.Density.formula_limit
+    module: SolutionAsymptotic
+    status: proved
+  - source: Section 3. Exhaustion certificates, nonexistence in the first three searches,
+      partition sizes and the sum of the recorded rejection counts.
+    lean: Hamming.Mask.check_sound
+    module: SolutionExclusions
+    status: proved
+  - source: Section 3. Exhaustion certificates, nonexistence in the first three searches,
+      partition sizes and the sum of the recorded rejection counts.
+    lean: Hamming.Mask.all6
+    module: SolutionExclusions
+    status: proved
+  - source: Section 3. Exhaustion certificates, nonexistence in the first three searches,
+      partition sizes and the sum of the recorded rejection counts.
+    lean: Hamming.Mask.all7
+    module: SolutionExclusions
+    status: proved
+  - source: Section 3. Exhaustion certificates, nonexistence in the first three searches,
+      partition sizes and the sum of the recorded rejection counts.
+    lean: Hamming.Mask.all8
+    module: SolutionExclusions
+    status: proved
+  - source: Section 3. Exhaustion certificates, nonexistence in the first three searches,
+      partition sizes and the sum of the recorded rejection counts.
+    lean: Hamming.Mask.exclude
+    module: SolutionExclusions
+    status: proved
+  - source: Section 3. Exhaustion certificates, nonexistence in the first three searches,
+      partition sizes and the sum of the recorded rejection counts.
+    lean: Hamming.partition_sizes
+    module: SolutionExclusions
+    status: proved
+  - source: Section 3. Exhaustion certificates, nonexistence in the first three searches,
+      partition sizes and the sum of the recorded rejection counts.
+    lean: Hamming.exclusions
+    module: SolutionExclusions
+    status: proved
+  - source: Section 3. Exhaustion certificates, nonexistence in the first three searches,
+      partition sizes and the sum of the recorded rejection counts.
+    lean: Hamming.recheck_total
+    module: SolutionExclusions
+    status: proved
