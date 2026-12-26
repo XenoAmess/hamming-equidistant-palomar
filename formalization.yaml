@@ -1,0 +1,125 @@
+version: v0.4
+project:
+  name: The Equidistant Dimension of Three-Factor Hamming Graphs
+  description: For a product of three complete graphs determine the least size of
+    a set S such that every pair of distinct vertices outside S has equal distances
+    from some member of S. Classify minimum sets and count them as the alphabet sizes
+    change.
+  authors:
+  - Jin Xu
+  responsible_maintainers:
+  - Jin Xu
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05C12
+  - 05C30
+sources:
+- title: The Equidistant Dimension of Three-Factor Hamming Graphs
+  type: article
+  id: 10.5281/zenodo.25666728
+  location: https://doi.org/10.5281/zenodo.25666728
+  relationship: formalizes
+  authors:
+  - Jin Xu
+  note: Preprint v2.1. This proof supplement extends its archived Lean project.
+status:
+  scope: Each configuration compares exactly the named results of its separate challenge.
+    See the README for the scope of each file. Only challenge statements use placeholders.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models:
+    - GPT-6
+    framework: OpenAI Codex
+    tool_setup: OpenAI ChatGPT and Codex assisted with research, proofs, witness generation,
+      computations, writing, editing and checking the Lean formalization with Lean
+      4.37.1 and Mathlib.
+  notes: Jin Xu is the responsible maintainer.
+fidelity:
+  divergences: Vertices use finite ordinals. The minimum is expressed by simultaneous
+    attainment and a lower bound. Some displayed results have several statements.
+    Run times, software observations, historical and bibliographic claims are outside
+    the mathematical scope.
+review:
+  status: agent-reviewed
+  notes: Internal statement and proof checks. No external peer review claimed.
+alignment:
+  namespace: Hamming
+  statements:
+  - source: Sections 1, 3 and 8. Graph distance, the projection bound, monotonicity,
+      the upper bound and the exact minimum, with normalization and the restricted
+      growth encoding.
+    lean: Hamming.shortest
+    module: SolutionDimension
+    status: proved
+  - source: Sections 1, 3 and 8. Graph distance, the projection bound, monotonicity,
+      the upper bound and the exact minimum, with normalization and the restricted
+      growth encoding.
+    lean: Hamming.fiber_bound
+    module: SolutionDimension
+    status: proved
+  - source: Sections 1, 3 and 8. Graph distance, the projection bound, monotonicity,
+      the upper bound and the exact minimum, with normalization and the restricted
+      growth encoding.
+    lean: Hamming.Equalizes.mono
+    module: SolutionDimension
+    status: proved
+  - source: Sections 1, 3 and 8. Graph distance, the projection bound, monotonicity,
+      the upper bound and the exact minimum, with normalization and the restricted
+      growth encoding.
+    lean: Hamming.nonbinary_upper
+    module: SolutionDimension
+    status: proved
+  - source: Sections 1, 3 and 8. Graph distance, the projection bound, monotonicity,
+      the upper bound and the exact minimum, with normalization and the restricted
+      growth encoding.
+    lean: Hamming.dimension
+    module: SolutionDimension
+    status: proved
+  - source: Sections 1, 3 and 8. Graph distance, the projection bound, monotonicity,
+      the upper bound and the exact minimum, with normalization and the restricted
+      growth encoding.
+    lean: Hamming.normalize_orbit
+    module: SolutionDimension
+    status: proved
+  - source: Sections 1, 3 and 8. Graph distance, the projection bound, monotonicity,
+      the upper bound and the exact minimum, with normalization and the restricted
+      growth encoding.
+    lean: Hamming.normalize_sorted
+    module: SolutionDimension
+    status: proved
+  - source: Sections 1, 3 and 8. Graph distance, the projection bound, monotonicity,
+      the upper bound and the exact minimum, with normalization and the restricted
+      growth encoding.
+    lean: Hamming.cover_plane
+    module: SolutionDimension
+    status: proved
+  - source: Sections 1, 3 and 8. Graph distance, the projection bound, monotonicity,
+      the upper bound and the exact minimum, with normalization and the restricted
+      growth encoding.
+    lean: Hamming.width_six
+    module: SolutionDimension
+    status: proved
+  - source: Sections 1, 3 and 8. Graph distance, the projection bound, monotonicity,
+      the upper bound and the exact minimum, with normalization and the restricted
+      growth encoding.
+    lean: Hamming.width_seven
+    module: SolutionDimension
+    status: proved
+  - source: Sections 1, 3 and 8. Graph distance, the projection bound, monotonicity,
+      the upper bound and the exact minimum, with normalization and the restricted
+      growth encoding.
+    lean: Hamming.width_eight
+    module: SolutionDimension
+    status: proved

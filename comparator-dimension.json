@@ -1,0 +1,23 @@
+{
+  "challenge_module": "ChallengeDimension",
+  "solution_module": "SolutionDimension",
+  "theorem_names": [
+    "Hamming.shortest",
+    "Hamming.fiber_bound",
+    "Hamming.Equalizes.mono",
+    "Hamming.nonbinary_upper",
+    "Hamming.dimension",
+    "Hamming.normalize_orbit",
+    "Hamming.normalize_sorted",
+    "Hamming.cover_plane",
+    "Hamming.width_six",
+    "Hamming.width_seven",
+    "Hamming.width_eight"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
