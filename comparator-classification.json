@@ -1,0 +1,18 @@
+{
+  "challenge_module": "ChallengeClassification",
+  "solution_module": "SolutionClassification",
+  "theorem_names": [
+    "Hamming.Classification.assigned_support",
+    "Hamming.Classification.flag_iff",
+    "Hamming.Classification.basis_iff",
+    "Hamming.Classification.same_dimension_iff",
+    "Hamming.Classification.same_decline_iff",
+    "Hamming.Classification.decline_given_exact"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

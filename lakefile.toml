@@ -1,6 +1,6 @@
 name = "hamming"
 version = "0.1.0"
-defaultTargets = ["SolutionDimension", "ChallengeDimension", "SolutionBinary", "ChallengeBinary", "SolutionCross", "ChallengeCross", "SolutionProjection", "ChallengeProjection", "SolutionCatalogue", "ChallengeCatalogue", "SolutionAsymptotic", "ChallengeAsymptotic", "SolutionExclusions", "ChallengeExclusions", "SolutionExamples", "ChallengeExamples", "SolutionPartition", "ChallengePartition"]
+defaultTargets = ["SolutionDimension", "ChallengeDimension", "SolutionBinary", "ChallengeBinary", "SolutionCross", "ChallengeCross", "SolutionProjection", "ChallengeProjection", "SolutionCatalogue", "ChallengeCatalogue", "SolutionAsymptotic", "ChallengeAsymptotic", "SolutionExclusions", "ChallengeExclusions", "SolutionExamples", "ChallengeExamples", "SolutionPartition", "ChallengePartition", "SolutionAssembly", "ChallengeAssembly", "SolutionSpecial", "ChallengeSpecial", "SolutionBridge", "ChallengeBridge", "SolutionClassification", "ChallengeClassification", "SolutionTransport", "ChallengeTransport"]
 
 [[require]]
 name = "mathlib"
@@ -63,3 +63,33 @@ name = "SolutionPartition"
 
 [[lean_lib]]
 name = "ChallengePartition"
+
+[[lean_lib]]
+name = "SolutionAssembly"
+
+[[lean_lib]]
+name = "ChallengeAssembly"
+
+[[lean_lib]]
+name = "SolutionSpecial"
+
+[[lean_lib]]
+name = "ChallengeSpecial"
+
+[[lean_lib]]
+name = "SolutionBridge"
+
+[[lean_lib]]
+name = "ChallengeBridge"
+
+[[lean_lib]]
+name = "SolutionClassification"
+
+[[lean_lib]]
+name = "ChallengeClassification"
+
+[[lean_lib]]
+name = "SolutionTransport"
+
+[[lean_lib]]
+name = "ChallengeTransport"

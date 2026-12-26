@@ -37,6 +37,9 @@ abbrev Board (b c : ℕ) := Cell b c → Fin 2
 def transversal (f : Board b c) : Finset (Point 2 b c) :=
   Finset.univ.image fun u => (f u, u)
 
+-- Binary.lean first uses Fin 2 numerals here. The later predicates share its NeZero proof.
+def other (x : Fin 2) : Fin 2 := if x = 0 then 1 else 0
+
 def frame (u v w : Cell b c) : Prop :=
   (u.1 = w.1 ∧ u.2 ≠ w.2 ∧ v.2 ≠ w.2) ∨
   (u.2 = w.2 ∧ u.1 ≠ w.1 ∧ v.1 ≠ w.1)
@@ -74,9 +77,16 @@ abbrev Pair (b c : ℕ) := Cell b c × Cell b c
 def pairs (b c : ℕ) : Finset (Pair b c) :=
   univ.filter fun p => p.1.1 ≠ p.2.1 ∧ p.1.2 ≠ p.2.2
 
+section
+-- BoardCount.lean starts a fresh proof cache. Reproduce its local numeral proof
+-- so that the single-file challenge gives asks the same dependencies in Lean 4.37.1.
+local instance (priority := 2000) asks._proof_1 : @NeZero ℕ Zero.ofOfNat0 (1+1) :=
+  @Nat.instNeZeroSucc 1
+
 def asks (J : Finset (Pair b c)) (w : Cell b c) (z : Fin 2) : Prop :=
   ∃ p ∈ J, (z = 0 ∧ (w = p.1 ∨ frame p.2 p.1 w)) ∨
            (z = 1 ∧ (w = p.2 ∨ frame p.1 p.2 w))
+end
 
 def fixed (J : Finset (Pair b c)) := univ.filter fun w => ∃ z, asks J w z
 

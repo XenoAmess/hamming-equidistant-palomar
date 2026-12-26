@@ -1,0 +1,17 @@
+{
+  "challenge_module": "ChallengeTransport",
+  "solution_module": "SolutionTransport",
+  "theorem_names": [
+    "Hamming.Transport.restrict",
+    "Hamming.Transport.vertex",
+    "Hamming.Transport.transport",
+    "Hamming.Transport.invariant",
+    "Hamming.Transport.equalizes_iff"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

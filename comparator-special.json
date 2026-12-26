@@ -1,0 +1,43 @@
+{
+  "challenge_module": "ChallengeSpecial",
+  "solution_module": "SolutionSpecial",
+  "theorem_names": [
+    "Hamming.Survival.restrict",
+    "Hamming.Survival.permute",
+    "Hamming.Survival.match_letters",
+    "Hamming.Survival.avoids_iff",
+    "Hamming.Survival.uniform",
+    "Hamming.Survival.double_count",
+    "Hamming.Survival.card_added",
+    "Hamming.Survival.added_one",
+    "Hamming.Survival.surviving_image",
+    "Hamming.Survival.surviving_card",
+    "Hamming.Survival.survival_choose",
+    "Hamming.Survival.survival_one",
+    "Hamming.Survival.lost_card",
+    "Hamming.Survival.fresh_card",
+    "Hamming.Special.mem_family",
+    "Hamming.Special.family_injective",
+    "Hamming.Special.card_examples",
+    "Hamming.Special.unique_template",
+    "Hamming.Special.canonical",
+    "Hamming.Special.rename_dist",
+    "Hamming.Special.rename_family",
+    "Hamming.Special.encoded",
+    "Hamming.Special.is_basis",
+    "Hamming.Special.transpose_family",
+    "Hamming.Special.template_iff",
+    "Hamming.Special.full_support",
+    "Hamming.Special.fails",
+    "Hamming.Special.image_fails",
+    "Hamming.Special.examples_subset",
+    "Hamming.Special.counts_334",
+    "Hamming.Special.all_failures_334"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "challenge_module": "ChallengeBridge",
+  "solution_module": "SolutionBridge",
+  "theorem_names": [
+    "Hamming.Orbit.mem_image",
+    "Hamming.Orbit.row_inj",
+    "Hamming.Orbit.image_card",
+    "Hamming.Orbit.matching",
+    "Hamming.Orbit.image_act",
+    "Hamming.Orbit.act_injective",
+    "Hamming.Orbit.presentation_ext",
+    "Hamming.Orbit.act_transitive",
+    "Hamming.Orbit.fiber_count",
+    "Hamming.Orbit.orbit_count",
+    "Hamming.Orbit.same_of_image_eq",
+    "Hamming.Bridge.complete",
+    "Hamming.Embedding.Covers.bijective",
+    "Hamming.Embedding.Covers.card",
+    "Hamming.Embedding.Covers.relabel",
+    "Hamming.Embedding.axis_cases",
+    "Hamming.Embedding.axis_perm",
+    "Hamming.Embedding.get_orders",
+    "Hamming.Embedding.orders_inv",
+    "Hamming.Embedding.D_orders",
+    "Hamming.Embedding.inside_axes",
+    "Hamming.Embedding.inside_orders",
+    "Hamming.Embedding.covers",
+    "Hamming.Embedding.presented_card",
+    "Hamming.Embedding.transfer",
+    "Hamming.Embedding.survives_iff",
+    "Hamming.Embedding.total_card"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

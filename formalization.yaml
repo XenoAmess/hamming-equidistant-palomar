@@ -973,3 +973,678 @@ alignment:
     lean: Hamming.Partition.representatives
     module: SolutionPartition
     status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Loss.five_dominates
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.basis_iff
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.exchange12
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.exchange23
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.exact_min
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.large_count
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.binary_count
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.seven_dist
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.incl_injective
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.dist_incl
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.restrict
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.step
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.lost_eq
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.remains_basis
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.fresh_eq
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.all_survive_iff
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.none_survive_iff
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.large_survival
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.orbit_formula
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.table_identity
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.survival_count
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.middle_count
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.nonbinary_count
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.nonbinary_survival
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.total_eq
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.all_signs
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.sign_iff
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.three_to_four
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.four_to_five
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.six_or_more
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.six_to_seven
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.lost_count
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.fresh_count
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.lost_terms
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.changes_iff
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.fresh_terms
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.examples
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.three_loss
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.four_loss
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.five_loss
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.four_tied
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.nonminimum
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.counts_33
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.three_tied
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.three_net
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.four_gain
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.five_gain
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.five_gain_tied
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.five_gain_large
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.four_more
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.five_first
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.five_more
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.positive_iff
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.change_three
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.change_four
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.change_six
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.large_side
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.uses_new_letter
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.fresh_positive
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.strict_without_loss
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.binary_initial
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.binary_difference
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.crossing_small
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.crossing_three
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.choose_growth
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 1, 5 and 6. Counts of actual minimum sets, nested boxes, changes
+      of dimension and all growth signs.
+    lean: Hamming.Assembly.crossing_large
+    module: SolutionAssembly
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Survival.restrict
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Survival.permute
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Survival.match_letters
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Survival.avoids_iff
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Survival.uniform
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Survival.double_count
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Survival.card_added
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Survival.added_one
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Survival.surviving_image
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Survival.surviving_card
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Survival.survival_choose
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Survival.survival_one
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Survival.lost_card
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Survival.fresh_card
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Special.mem_family
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Special.family_injective
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Special.card_examples
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Special.unique_template
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Special.canonical
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Special.rename_dist
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Special.rename_family
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Special.encoded
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Special.is_basis
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Special.transpose_family
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Special.template_iff
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Special.full_support
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Special.fails
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Special.image_fails
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Special.examples_subset
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Special.counts_334
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 5 and 6. The exceptional family of 36 sets, survival and double
+      counting.
+    lean: Hamming.Special.all_failures_334
+    module: SolutionSpecial
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Orbit.mem_image
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Orbit.row_inj
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Orbit.image_card
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Orbit.matching
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Orbit.image_act
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Orbit.act_injective
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Orbit.presentation_ext
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Orbit.act_transitive
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Orbit.fiber_count
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Orbit.orbit_count
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Orbit.same_of_image_eq
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Bridge.complete
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Embedding.Covers.bijective
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Embedding.Covers.card
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Embedding.Covers.relabel
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Embedding.axis_cases
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Embedding.axis_perm
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Embedding.get_orders
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Embedding.orders_inv
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Embedding.D_orders
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Embedding.inside_axes
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Embedding.inside_orders
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Embedding.covers
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Embedding.presented_card
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Embedding.transfer
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Embedding.survives_iff
+    module: SolutionBridge
+    status: proved
+  - source: Sections 4, 5 and 8. Completeness of the catalogue, the orbit fibres and
+      the number of embeddings.
+    lean: Hamming.Embedding.total_card
+    module: SolutionBridge
+    status: proved
+  - source: Abstract and Theorem 5. The complete rule in both directions, and decline
+      with unchanged dimension.
+    lean: Hamming.Classification.assigned_support
+    module: SolutionClassification
+    status: proved
+  - source: Abstract and Theorem 5. The complete rule in both directions, and decline
+      with unchanged dimension.
+    lean: Hamming.Classification.flag_iff
+    module: SolutionClassification
+    status: proved
+  - source: Abstract and Theorem 5. The complete rule in both directions, and decline
+      with unchanged dimension.
+    lean: Hamming.Classification.basis_iff
+    module: SolutionClassification
+    status: proved
+  - source: Abstract and Theorem 5. The complete rule in both directions, and decline
+      with unchanged dimension.
+    lean: Hamming.Classification.same_dimension_iff
+    module: SolutionClassification
+    status: proved
+  - source: Abstract and Theorem 5. The complete rule in both directions, and decline
+      with unchanged dimension.
+    lean: Hamming.Classification.same_decline_iff
+    module: SolutionClassification
+    status: proved
+  - source: Abstract and Theorem 5. The complete rule in both directions, and decline
+      with unchanged dimension.
+    lean: Hamming.Classification.decline_given_exact
+    module: SolutionClassification
+    status: proved
+  - source: Lemma 3. Arbitrary nonempty row sets with the same equality partitions
+      and spare-letter flags.
+    lean: Hamming.Transport.restrict
+    module: SolutionTransport
+    status: proved
+  - source: Lemma 3. Arbitrary nonempty row sets with the same equality partitions
+      and spare-letter flags.
+    lean: Hamming.Transport.vertex
+    module: SolutionTransport
+    status: proved
+  - source: Lemma 3. Arbitrary nonempty row sets with the same equality partitions
+      and spare-letter flags.
+    lean: Hamming.Transport.transport
+    module: SolutionTransport
+    status: proved
+  - source: Lemma 3. Arbitrary nonempty row sets with the same equality partitions
+      and spare-letter flags.
+    lean: Hamming.Transport.invariant
+    module: SolutionTransport
+    status: proved
+  - source: Lemma 3. Arbitrary nonempty row sets with the same equality partitions
+      and spare-letter flags.
+    lean: Hamming.Transport.equalizes_iff
+    module: SolutionTransport
+    status: proved

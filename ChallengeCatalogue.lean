@@ -736,10 +736,6 @@ theorem realizes_iff (t : Entry) (ht : t ∈ table) (a : ℕ) :
 -- §5 Each listed entry realizes a minimum equalizer in some box in the stated range.
 theorem every_appears (t : Entry) (ht : t ∈ table) : ∃ a, Realizable t a := by sorry
 
-section
--- Use the same witness for decidable list membership as the catalogue proofs.
-attribute [local instance 1100] Std.LawfulBEqOrd.lawfulBEq
-
 -- §5 Filtering by realizability agrees with filtering by the recorded minimum sides.
 theorem realizing_eq (a : ℕ) :
     realizing a = table.filter fun t => decide (a ∈ t.minima) := by sorry
@@ -747,8 +743,6 @@ theorem realizing_eq (a : ℕ) :
 -- §5 Simultaneous realizability at two minimum sides is recorded by their joint membership.
 theorem common_eq (a b : ℕ) :
     common a b = table.filter fun t => decide (a ∈ t.minima ∧ b ∈ t.minima) := by sorry
-
-end
 
 -- §5 The four counts are 136, 12, 42 and 55, with 26 entries shared by minima five and six.
 theorem counts :
@@ -788,6 +782,11 @@ def test (x y : Row) (h : Match) : Bool :=
   ((x.1 == h.1.1) == (y.1 == h.2.1)) &&
   ((x.2.1 == h.1.2.1) == (y.2.1 == h.2.2.1)) &&
   ((x.2.2 == h.1.2.2) == (y.2.2 == h.2.2.2))
+
+def paths : List Row → List Row → List Match → List (List Row)
+  | [], _, _ => [[]]
+  | x :: X, Y, H => (Y.filter fun y => H.all (test x y)).flatMap fun y =>
+      (paths X (Y.erase y) ((x,y)::H)).map (y :: ·)
 
 def count : List Row → List Row → List Match → ℕ
   | [], _, _ => 1
