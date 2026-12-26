@@ -11,5 +11,7 @@ Each comparator names the exact targets for one mechanical check. Its challenge 
 * [catalogue](comparator-catalogue.json) (28 targets). Sections 4, 5 and 8. The catalogue of 219 representatives, all extension flags, separation, support counts and stabilizer orders.
 * [asymptotic](comparator-asymptotic.json) (52 targets). Sections 3 and 7. Partial diagonals, the injective-column criterion, word counts, collision estimates and limiting proportions.
 * [exclusions](comparator-exclusions.json) (8 targets). Section 3. Exhaustion certificates, nonexistence in the first three searches, partition sizes and the sum of the recorded rejection counts.
+* [examples](comparator-examples.json) (19 targets). Sections 2 through 4. Explicit constructions, matching sets, binary bounds and the incomparable spare flags.
+* [partition](comparator-partition.json) (9 targets). Section 3. Restricted growth coding, the adjacent generators of the stabilizer and completeness of orbit reduction.
 
 Run `lake build` with the pinned toolchain. A mechanical preflight does not constitute peer review or permanent registration.

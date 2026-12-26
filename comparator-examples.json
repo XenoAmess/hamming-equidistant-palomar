@@ -1,0 +1,31 @@
+{
+  "challenge_module": "ChallengeExamples",
+  "solution_module": "SolutionExamples",
+  "theorem_names": [
+    "Hamming.Examples.constant_board",
+    "Hamming.Examples.constant_first",
+    "Hamming.Examples.alternating",
+    "Hamming.Examples.fraction_bound",
+    "Hamming.Examples.ratio_half",
+    "Hamming.Examples.rate_row",
+    "Hamming.Examples.rate_col",
+    "Hamming.Examples.rate_bounds",
+    "Hamming.Examples.fiber_covers",
+    "Hamming.Examples.score_dist",
+    "Hamming.Examples.skip_iff",
+    "Hamming.Examples.score_classes",
+    "Hamming.Examples.witness_iff",
+    "Hamming.Examples.seven_check",
+    "Hamming.Examples.eight_check",
+    "Hamming.Examples.nine_check",
+    "Hamming.Examples.spare_failure",
+    "Hamming.Examples.admissible_flags",
+    "Hamming.Examples.maximal_flags"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

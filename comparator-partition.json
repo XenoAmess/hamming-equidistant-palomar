@@ -1,0 +1,21 @@
+{
+  "challenge_module": "ChallengePartition",
+  "solution_module": "SolutionPartition",
+  "theorem_names": [
+    "Hamming.Partition.unique_word",
+    "Hamming.Partition.growth_iff",
+    "Hamming.Partition.unique_rg",
+    "Hamming.Partition.ordered_layout",
+    "Hamming.Partition.block_action",
+    "Hamming.Partition.realize_blocks",
+    "Hamming.Partition.generate_inside",
+    "Hamming.Partition.stabilizer",
+    "Hamming.Partition.representatives"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

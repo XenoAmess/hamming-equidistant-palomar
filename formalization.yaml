@@ -833,3 +833,143 @@ alignment:
     lean: Hamming.recheck_total
     module: SolutionExclusions
     status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.constant_board
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.constant_first
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.alternating
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.fraction_bound
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.ratio_half
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.rate_row
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.rate_col
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.rate_bounds
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.fiber_covers
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.score_dist
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.skip_iff
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.score_classes
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.witness_iff
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.seven_check
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.eight_check
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.nine_check
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.spare_failure
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.admissible_flags
+    module: SolutionExamples
+    status: proved
+  - source: Sections 2 through 4. Explicit constructions, matching sets, binary bounds
+      and the incomparable spare flags.
+    lean: Hamming.Examples.maximal_flags
+    module: SolutionExamples
+    status: proved
+  - source: Section 3. Restricted growth coding, the adjacent generators of the stabilizer
+      and completeness of orbit reduction.
+    lean: Hamming.Partition.unique_word
+    module: SolutionPartition
+    status: proved
+  - source: Section 3. Restricted growth coding, the adjacent generators of the stabilizer
+      and completeness of orbit reduction.
+    lean: Hamming.Partition.growth_iff
+    module: SolutionPartition
+    status: proved
+  - source: Section 3. Restricted growth coding, the adjacent generators of the stabilizer
+      and completeness of orbit reduction.
+    lean: Hamming.Partition.unique_rg
+    module: SolutionPartition
+    status: proved
+  - source: Section 3. Restricted growth coding, the adjacent generators of the stabilizer
+      and completeness of orbit reduction.
+    lean: Hamming.Partition.ordered_layout
+    module: SolutionPartition
+    status: proved
+  - source: Section 3. Restricted growth coding, the adjacent generators of the stabilizer
+      and completeness of orbit reduction.
+    lean: Hamming.Partition.block_action
+    module: SolutionPartition
+    status: proved
+  - source: Section 3. Restricted growth coding, the adjacent generators of the stabilizer
+      and completeness of orbit reduction.
+    lean: Hamming.Partition.realize_blocks
+    module: SolutionPartition
+    status: proved
+  - source: Section 3. Restricted growth coding, the adjacent generators of the stabilizer
+      and completeness of orbit reduction.
+    lean: Hamming.Partition.generate_inside
+    module: SolutionPartition
+    status: proved
+  - source: Section 3. Restricted growth coding, the adjacent generators of the stabilizer
+      and completeness of orbit reduction.
+    lean: Hamming.Partition.stabilizer
+    module: SolutionPartition
+    status: proved
+  - source: Section 3. Restricted growth coding, the adjacent generators of the stabilizer
+      and completeness of orbit reduction.
+    lean: Hamming.Partition.representatives
+    module: SolutionPartition
+    status: proved
