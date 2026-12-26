@@ -184,8 +184,8 @@ abbrev Batch := List (List ℕ × ℕ)
 def Done (k : ℕ) (A : List ℕ) (bs : List (List ℕ)) :=
   ∀ B ∈ bs, ∃ t, check k A B t = true
 
--- §3 Full rejection of a pair of columns
 variable {k bit a b c : ℕ} {A B C : List ℕ}
+-- §3 A full rejection mask rules out the projected pair of columns.
 theorem check_sound (ha : k-3 ≤ a) (hb : k-3 ≤ b) (hc : k-3 ≤ c)
     (ba : ∀ i ∈ A, i < a) (bb : ∀ i ∈ B, i < b) (bc : ∀ i ∈ C, i < c)
     (len : C.length = k) (rg : RG C) (good : EqualList a b c (A.zip (B.zip C)))
@@ -209,25 +209,27 @@ def second (k : ℕ) (A : List ℕ) := (words k 0).filter (ordered A)
 def Closed (k : ℕ) (A : List ℕ) := Done k A (second k A)
 def All (k : ℕ) := ∀ A ∈ first k, Closed k A
 
--- §3 All first and second columns tested
+-- §3 Every six-row pair of normalized columns has a rejection certificate.
 theorem all6 : All 6 := by sorry
+-- §3 Every seven-row pair of normalized columns has a rejection certificate.
 theorem all7 : All 7 := by sorry
+-- §3 Every eight-row pair of normalized columns has a rejection certificate.
 theorem all8 : All 8 := by sorry
+-- §3 The normalized search excludes actual equalizers in the indicated range.
 theorem exclude {k a b c : ℕ} (cert : All k) (pos : 0 < k) (ha : k-3 ≤ a)
     (hb : k-3 ≤ b) (hc : k-3 ≤ c) (cap : a ≤ 6 ∨ k ≤ 6)
     (S : Finset (Point a b c)) (he : Equalizes S) (hk : S.card = k) : False := by sorry
 end Mask
-/-- There is one bit for each restricted growth word. -/
+-- §3 Each restricted growth word occupies one bit.
 theorem partition_sizes :
     width 6 = 203 ∧ width 7 = 877 ∧ width 8 = 4140 ∧ width 9 = 21147 := by sorry
-/-- The three empty rows of the search table as a statement on actual sets. -/
+-- §3 The first three searches exclude the stated sizes of equalizers.
 theorem exclusions {a b c k : ℕ} (S : Finset (Point a b c))
     (sizes : (k = 6 ∧ 3 ≤ a ∧ 3 ≤ b ∧ 3 ≤ c) ∨
              (k = 7 ∧ 4 ≤ a ∧ a ≤ 6 ∧ 4 ≤ b ∧ 4 ≤ c) ∨
              (k = 8 ∧ 5 ≤ a ∧ a ≤ 6 ∧ 5 ≤ b ∧ 5 ≤ c))
     (h : S.card = k) : ¬ Equalizes S := by sorry
-/-- Arithmetic of the rejection count, given the measured numbers of arrays
-and successful arrays in the four lines of data/cross.txt. -/
+-- §3 The independent counts give the total number of rejections.
 theorem recheck_total (total pass : Fin 4 → ℕ)
     (ht : total 0 = 19635 ∧ total 1 = 263431 ∧ total 2 = 4977521 ∧ total 3 = 91958051)
     (hp : pass 0 = 0 ∧ pass 1 = 3363 ∧ pass 2 = 330 ∧ pass 3 = 11265) :
