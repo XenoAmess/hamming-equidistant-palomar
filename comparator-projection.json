@@ -1,0 +1,43 @@
+{
+  "challenge_module": "ChallengeProjection",
+  "solution_module": "SolutionProjection",
+  "theorem_names": [
+    "Hamming.Boxes.in_box",
+    "Hamming.Boxes.chooseBand_eq",
+    "Hamming.Boxes.band_hit",
+    "Hamming.Boxes.cover_hit",
+    "Hamming.Boxes.certified",
+    "Hamming.Boxes.rejected",
+    "Hamming.Boxes.restrict",
+    "Hamming.Boxes.extend",
+    "Hamming.Boxes.compress",
+    "Hamming.Boxes.encode_inj",
+    "Hamming.Boxes.placed",
+    "Hamming.Boxes.minimum_flag",
+    "Hamming.Projection.matches_distance",
+    "Hamming.Projection.matches_iff",
+    "Hamming.Projection.delta_append",
+    "Hamming.Projection.delta_common",
+    "Hamming.Projection.avoid_iff",
+    "Hamming.Projection.avoid_swap",
+    "Hamming.Projection.outside_iff",
+    "Hamming.Projection.different_iff",
+    "Hamming.Projection.bad_different_iff",
+    "Hamming.Projection.bad_common_iff",
+    "Hamming.Projection.anchors",
+    "Hamming.Projection.bad_ne",
+    "Hamming.Projection.reject_iff",
+    "Hamming.Projection.success_iff",
+    "Hamming.Projection.projection_iff",
+    "Hamming.Projection.reduced_pair_iff",
+    "Hamming.Projection.exhaustion_iff",
+    "Hamming.Projection.equalizes_iff",
+    "Hamming.Projection.equalizes_projection_iff"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

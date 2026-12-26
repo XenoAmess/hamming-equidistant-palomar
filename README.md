@@ -5,5 +5,8 @@ Proof supplement to [Jin Xu, preprint v2.1](https://doi.org/10.5281/zenodo.25666
 Each comparator names the exact targets for one mechanical check. Its challenge imports only Mathlib. Only the specifications use placeholders. The proofs use at most propositional extensionality, classical choice and quotient soundness.
 
 * [dimension](comparator-dimension.json) (11 targets). Sections 1, 3 and 8. Graph distance, the projection bound, monotonicity, the upper bound and the exact minimum, with normalization and the restricted growth encoding.
+* [binary](comparator-binary.json) (11 targets). Sections 1, 2 and 6. Binary transversals, forbidden pairs, the two enumeration formulas, bounds and growth.
+* [cross](comparator-cross.json) (12 targets). Section 8. The weights in the independent enumeration and the total before testing.
+* [projection](comparator-projection.json) (31 targets). Sections 3, 4 and 8. Support restriction and extension, placement, and the two rejection criteria.
 
 Run `lake build` with the pinned toolchain. A mechanical preflight does not constitute peer review or permanent registration.

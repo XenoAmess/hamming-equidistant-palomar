@@ -1,6 +1,6 @@
 name = "hamming"
 version = "0.1.0"
-defaultTargets = ["SolutionDimension", "ChallengeDimension"]
+defaultTargets = ["SolutionDimension", "ChallengeDimension", "SolutionBinary", "ChallengeBinary", "SolutionCross", "ChallengeCross", "SolutionProjection", "ChallengeProjection"]
 
 [[require]]
 name = "mathlib"
@@ -15,3 +15,21 @@ name = "SolutionDimension"
 
 [[lean_lib]]
 name = "ChallengeDimension"
+
+[[lean_lib]]
+name = "SolutionBinary"
+
+[[lean_lib]]
+name = "ChallengeBinary"
+
+[[lean_lib]]
+name = "SolutionCross"
+
+[[lean_lib]]
+name = "ChallengeCross"
+
+[[lean_lib]]
+name = "SolutionProjection"
+
+[[lean_lib]]
+name = "ChallengeProjection"

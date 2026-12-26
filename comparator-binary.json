@@ -1,0 +1,23 @@
+{
+  "challenge_module": "ChallengeBinary",
+  "solution_module": "SolutionBinary",
+  "theorem_names": [
+    "Hamming.binary_exact",
+    "Hamming.Binary.large_bases",
+    "Hamming.Binary.two_bases",
+    "Hamming.Binary.two_count",
+    "Hamming.Binary.board_count",
+    "Hamming.Binary.frame_card",
+    "Hamming.Binary.upper_number",
+    "Hamming.Binary.union_bound",
+    "Hamming.Binary.number_bounds",
+    "Hamming.Binary.two_growth",
+    "Hamming.Binary.board_growth"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

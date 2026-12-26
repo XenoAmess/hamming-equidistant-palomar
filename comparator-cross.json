@@ -1,0 +1,24 @@
+{
+  "challenge_module": "ChallengeCross",
+  "solution_module": "SolutionCross",
+  "theorem_names": [
+    "Hamming.Cross.count_orders",
+    "Hamming.Cross.count_names",
+    "Hamming.Cross.cell_dvd",
+    "Hamming.Cross.tied_count",
+    "Hamming.Cross.canonical_exists",
+    "Hamming.Cross.canonical_unique",
+    "Hamming.Cross.weight_identity",
+    "Hamming.Cross.weight_staged",
+    "Hamming.Cross.second_enumeration",
+    "Hamming.Cross.equalizer_enumeration",
+    "Hamming.Cross.unfiltered",
+    "Hamming.Cross.fractional_example"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

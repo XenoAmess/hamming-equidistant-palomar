@@ -123,3 +123,273 @@ alignment:
     lean: Hamming.width_eight
     module: SolutionDimension
     status: proved
+  - source: Sections 1, 2 and 6. Binary transversals, forbidden pairs, the two enumeration
+      formulas, bounds and growth.
+    lean: Hamming.binary_exact
+    module: SolutionBinary
+    status: proved
+  - source: Sections 1, 2 and 6. Binary transversals, forbidden pairs, the two enumeration
+      formulas, bounds and growth.
+    lean: Hamming.Binary.large_bases
+    module: SolutionBinary
+    status: proved
+  - source: Sections 1, 2 and 6. Binary transversals, forbidden pairs, the two enumeration
+      formulas, bounds and growth.
+    lean: Hamming.Binary.two_bases
+    module: SolutionBinary
+    status: proved
+  - source: Sections 1, 2 and 6. Binary transversals, forbidden pairs, the two enumeration
+      formulas, bounds and growth.
+    lean: Hamming.Binary.two_count
+    module: SolutionBinary
+    status: proved
+  - source: Sections 1, 2 and 6. Binary transversals, forbidden pairs, the two enumeration
+      formulas, bounds and growth.
+    lean: Hamming.Binary.board_count
+    module: SolutionBinary
+    status: proved
+  - source: Sections 1, 2 and 6. Binary transversals, forbidden pairs, the two enumeration
+      formulas, bounds and growth.
+    lean: Hamming.Binary.frame_card
+    module: SolutionBinary
+    status: proved
+  - source: Sections 1, 2 and 6. Binary transversals, forbidden pairs, the two enumeration
+      formulas, bounds and growth.
+    lean: Hamming.Binary.upper_number
+    module: SolutionBinary
+    status: proved
+  - source: Sections 1, 2 and 6. Binary transversals, forbidden pairs, the two enumeration
+      formulas, bounds and growth.
+    lean: Hamming.Binary.union_bound
+    module: SolutionBinary
+    status: proved
+  - source: Sections 1, 2 and 6. Binary transversals, forbidden pairs, the two enumeration
+      formulas, bounds and growth.
+    lean: Hamming.Binary.number_bounds
+    module: SolutionBinary
+    status: proved
+  - source: Sections 1, 2 and 6. Binary transversals, forbidden pairs, the two enumeration
+      formulas, bounds and growth.
+    lean: Hamming.Binary.two_growth
+    module: SolutionBinary
+    status: proved
+  - source: Sections 1, 2 and 6. Binary transversals, forbidden pairs, the two enumeration
+      formulas, bounds and growth.
+    lean: Hamming.Binary.board_growth
+    module: SolutionBinary
+    status: proved
+  - source: Section 8. The weights in the independent enumeration and the total before
+      testing.
+    lean: Hamming.Cross.count_orders
+    module: SolutionCross
+    status: proved
+  - source: Section 8. The weights in the independent enumeration and the total before
+      testing.
+    lean: Hamming.Cross.count_names
+    module: SolutionCross
+    status: proved
+  - source: Section 8. The weights in the independent enumeration and the total before
+      testing.
+    lean: Hamming.Cross.cell_dvd
+    module: SolutionCross
+    status: proved
+  - source: Section 8. The weights in the independent enumeration and the total before
+      testing.
+    lean: Hamming.Cross.tied_count
+    module: SolutionCross
+    status: proved
+  - source: Section 8. The weights in the independent enumeration and the total before
+      testing.
+    lean: Hamming.Cross.canonical_exists
+    module: SolutionCross
+    status: proved
+  - source: Section 8. The weights in the independent enumeration and the total before
+      testing.
+    lean: Hamming.Cross.canonical_unique
+    module: SolutionCross
+    status: proved
+  - source: Section 8. The weights in the independent enumeration and the total before
+      testing.
+    lean: Hamming.Cross.weight_identity
+    module: SolutionCross
+    status: proved
+  - source: Section 8. The weights in the independent enumeration and the total before
+      testing.
+    lean: Hamming.Cross.weight_staged
+    module: SolutionCross
+    status: proved
+  - source: Section 8. The weights in the independent enumeration and the total before
+      testing.
+    lean: Hamming.Cross.second_enumeration
+    module: SolutionCross
+    status: proved
+  - source: Section 8. The weights in the independent enumeration and the total before
+      testing.
+    lean: Hamming.Cross.equalizer_enumeration
+    module: SolutionCross
+    status: proved
+  - source: Section 8. The weights in the independent enumeration and the total before
+      testing.
+    lean: Hamming.Cross.unfiltered
+    module: SolutionCross
+    status: proved
+  - source: Section 8. The weights in the independent enumeration and the total before
+      testing.
+    lean: Hamming.Cross.fractional_example
+    module: SolutionCross
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Boxes.in_box
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Boxes.chooseBand_eq
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Boxes.band_hit
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Boxes.cover_hit
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Boxes.certified
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Boxes.rejected
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Boxes.restrict
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Boxes.extend
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Boxes.compress
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Boxes.encode_inj
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Boxes.placed
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Boxes.minimum_flag
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.matches_distance
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.matches_iff
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.delta_append
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.delta_common
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.avoid_iff
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.avoid_swap
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.outside_iff
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.different_iff
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.bad_different_iff
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.bad_common_iff
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.anchors
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.bad_ne
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.reject_iff
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.success_iff
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.projection_iff
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.reduced_pair_iff
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.exhaustion_iff
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.equalizes_iff
+    module: SolutionProjection
+    status: proved
+  - source: Sections 3, 4 and 8. Support restriction and extension, placement, and
+      the two rejection criteria.
+    lean: Hamming.Projection.equalizes_projection_iff
+    module: SolutionProjection
+    status: proved
